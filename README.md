@@ -5,8 +5,8 @@
 <p align="center"><b>Last night's NBA games, as a 60-second vertical recap made automatically every morning.</b><br>
 Scores, the night's stars, comebacks and the plays you missed: narrated, and cut to the right clips.</p>
 
-<p align="center"><img src="demo.gif" width="270" alt="Demo: final scores, a game card, a player card and the animated Nightcap logo"></p>
-<p align="center"><sub>Demo from Dec 5, 2026, graphics only. In real use, each card also shows that player's own basket from your screen recording.</sub></p>
+<p align="center"><img src="demo.gif" width="270" alt="Demo: final scores, player cards with game clips and the animated Nightcap logo"></p>
+<p align="center"><sub>Excerpt of the Dec 5, 2026 recap: each player card shows that player's own basket, cut from a screen recording. Footage © NBA.</sub></p>
 
 Personal project: an end-to-end pipeline from public sports data to a finished video (ingestion, story selection, text-to-speech, OCR-driven clip matching, rendering).
 
@@ -72,6 +72,6 @@ sample/        one night of data for the offline demo
 
 ## Data, footage and licences
 
-Game data belongs to ESPN / the NBA and is used under their terms. **No footage is included or downloaded**: clips come from your own screen recordings, which stay on your machine (`recordings/` is git-ignored). Keep clips short and check each platform's rules before posting.
+Game data belongs to ESPN / the NBA and is used under their terms. **The code includes and downloads no footage**: clips come from your own screen recordings, which stay on your machine (`recordings/` is git-ignored). The only footage in this repo is the short excerpt in `demo.gif`, © NBA. Keep clips short and check each platform's rules before posting.
 
 Code under the MIT licence. Fonts (Anton, Archivo, Unbounded) under the SIL Open Font License, see `fonts/`.
